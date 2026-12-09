@@ -1,0 +1,19 @@
+name: life_doctor_translator
+description: تطبيق مترجم طبيب الحياة - القاموس الطبي، الاختصارات، والموسوعة السريرية والتمريضية
+publish_to: 'none'
+version: 2.1.0+3
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.3.2
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/life_doctor_db.json
