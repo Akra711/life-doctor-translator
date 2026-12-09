@@ -1,0 +1,293 @@
+{
+  "dictionary": [
+    {
+      "id": "d1",
+      "type": "term",
+      "term_en": "Myocardial Infarction",
+      "term_ar": "احتشاء عضلة القلب",
+      "synonyms": [
+        "Heart Attack",
+        "Coronary Thrombosis",
+        "MI"
+      ],
+      "specialty": "Cardiology | أمراض القلب",
+      "root": "Myo (عضلة) + Cardi (قلب) + Infarction (نخر الأنسجة)",
+      "definition_en": "Irreversible necrosis of heart muscle secondary to prolonged ischemia.",
+      "definition_ar": "موت أو تلف دائم في جزء من عضلة القلب نتيجة انقطاع التروية الدموية لفترة طويلة."
+    },
+    {
+      "id": "d2",
+      "type": "term",
+      "term_en": "Hypertension",
+      "term_ar": "فرط ضغط الدم",
+      "synonyms": [
+        "High Blood Pressure",
+        "HTN",
+        "Arterial Hypertension"
+      ],
+      "specialty": "Internal Medicine | الباطنية",
+      "root": "Hyper (فرط/زيادة) + Tension (ضغط)",
+      "definition_en": "Persistently elevated arterial blood pressure above normal physiological limits.",
+      "definition_ar": "ارتفاع مزمن في ضغط الدم الشرياني فوق المعدلات الفسيولوجية الطبيعية."
+    },
+    {
+      "id": "d3",
+      "type": "term",
+      "term_en": "Dyspnea",
+      "term_ar": "ضيق النفس / عسر التنفس",
+      "synonyms": [
+        "Shortness of Breath",
+        "SOB",
+        "Air Hunger"
+      ],
+      "specialty": "Pulmonology | الصدرية",
+      "root": "Dys (صعوبة) + Pnea (تنفس)",
+      "definition_en": "Subjective sensation of uncomfortable or labored breathing.",
+      "definition_ar": "إحساس ذاتي بصعوبة أو عدم راحة أثناء التنفس."
+    },
+    {
+      "id": "d4",
+      "type": "term",
+      "term_en": "Sepsis",
+      "term_ar": "إنتان الدم / تسمم الدم",
+      "synonyms": [
+        "Septicemia",
+        "Bloodstream Infection",
+        "SIRS with Infection"
+      ],
+      "specialty": "Critical Care | العناية المركزة",
+      "root": "Greek: Sepsis (Putrefaction / تعفن)",
+      "definition_en": "Life-threatening organ dysfunction caused by a dysregulated host response to infection.",
+      "definition_ar": "اختلال وظيفي مهدد للحياة في أعضاء الجسم ناتج عن استجابة مناعية مفرطة تجاه عدوى."
+    },
+    {
+      "id": "d5",
+      "type": "term",
+      "term_en": "Anaphylaxis",
+      "term_ar": "التأق / الصدمة التحسسية الحادة",
+      "synonyms": [
+        "Anaphylactic Shock",
+        "Severe Allergic Reaction"
+      ],
+      "specialty": "Emergency | الطوارئ",
+      "root": "Ana (عكس) + Phylaxis (حماية)",
+      "definition_en": "Rapid-onset, severe, systemic hypersensitivity reaction affecting airway, breathing, and circulation.",
+      "definition_ar": "تفاعل تحسسي جهازي حاد وسريع يهدد مجرى الهواء والتنفس والدورة الدموية."
+    },
+    {
+      "id": "d6",
+      "type": "term",
+      "term_en": "Hypoglycemia",
+      "term_ar": "نقص سكر الدم",
+      "synonyms": [
+        "Low Blood Sugar",
+        "Insulin Shock"
+      ],
+      "specialty": "Endocrinology | الغدد الصماء",
+      "root": "Hypo (نقص) + Glyc (سكر) + Emia (في الدم)",
+      "definition_en": "Abnormally low plasma glucose concentration (<70 mg/dL) causing neuroglycopenic symptoms.",
+      "definition_ar": "انخفاض غير طبيعي في مستوى الجلوكوز في الدم (<70 ملجم/ديسيلتر) يسبب أعراضاً عصبية وأدرينالية."
+    },
+    {
+      "id": "d7",
+      "type": "abbr",
+      "term_en": "STAT",
+      "term_ar": "فوراً / عاجل للغاية",
+      "synonyms": [
+        "Statim",
+        "Immediately",
+        "Urgent"
+      ],
+      "specialty": "Emergency | الطوارئ",
+      "root": "Latin: Statim (Immediately)",
+      "definition_en": "Medical order indicating an intervention or diagnostic test must be executed immediately.",
+      "definition_ar": "أمر طبي يُلزم بتنفيذ الإجراء أو التحليل أو إعطاء الدواء دون أي تأخير."
+    },
+    {
+      "id": "d8",
+      "type": "abbr",
+      "term_en": "PRN",
+      "term_ar": "عند اللزوم / عند الحاجة",
+      "synonyms": [
+        "Pro Re Nata",
+        "As Needed"
+      ],
+      "specialty": "Pharmacology | الصيدلة",
+      "root": "Latin: Pro Re Nata",
+      "definition_en": "Medication administration schedule indicating dosing only when symptoms occur.",
+      "definition_ar": "توجيه دوائي يعني إعطاء الجرعة فقط عند ظهور الأعراض مع الالتزام بالحد الأقصى اليومي."
+    },
+    {
+      "id": "d9",
+      "type": "abbr",
+      "term_en": "BID / TID / QID",
+      "term_ar": "مرتين / 3 مرات / 4 مرات يومياً",
+      "synonyms": [
+        "Bis In Die",
+        "Ter In Die",
+        "Quater In Die"
+      ],
+      "specialty": "Pharmacology | الصيدلة",
+      "root": "Latin Frequency Abbreviations",
+      "definition_en": "Dosing frequencies: BID (twice daily), TID (three times daily), QID (four times daily).",
+      "definition_ar": "تكرار الجرعات الدوائية: BID مرتين يومياً، TID ثلاث مرات يومياً، QID أربع مرات يومياً."
+    },
+    {
+      "id": "d10",
+      "type": "abbr",
+      "term_en": "NPO",
+      "term_ar": "صائم / ممنوع تناول أي شيء عن طريق الفم",
+      "synonyms": [
+        "Nil Per Os",
+        "Nothing By Mouth"
+      ],
+      "specialty": "Surgery & Nursing | الجراحة والتمريض",
+      "root": "Latin: Nil Per Os",
+      "definition_en": "Instruction to withhold all oral food and fluids prior to surgery or diagnostic procedures.",
+      "definition_ar": "تعليمات بمنع المريض من تناول أي طعام أو شراب عن طريق الفم قبل الجراحة أو الإجراءات التشخيصية."
+    },
+    {
+      "id": "d11",
+      "type": "abbr",
+      "term_en": "ABG",
+      "term_ar": "تحليل غازات الدم الشرياني",
+      "synonyms": [
+        "Arterial Blood Gas"
+      ],
+      "specialty": "Critical Care | العناية المركزة",
+      "root": "Arterial Blood Gas",
+      "definition_en": "Diagnostic test measuring arterial pH, PaO2, PaCO2, and HCO3 to assess acid-base and oxygenation.",
+      "definition_ar": "فحص يقيس درجة الحموضة (pH) وضغط الأكسجين وثاني أكسيد الكربون والبيكربونات في الدم الشرياني."
+    },
+    {
+      "id": "d12",
+      "type": "abbr",
+      "term_en": "CBC",
+      "term_ar": "تعداد الدم الكامل",
+      "synonyms": [
+        "Complete Blood Count",
+        "Full Blood Count (FBC)"
+      ],
+      "specialty": "Laboratory | المختبرات",
+      "root": "Complete Blood Count",
+      "definition_en": "Hematology panel evaluating RBCs, WBCs, Hemoglobin, Hematocrit, and Platelets.",
+      "definition_ar": "تحليل دم شامل يقيم كريات الدم الحمراء والبيضاء والهيموغلوبين والهيماتوكريت والصفائح الدموية."
+    }
+  ],
+  "diseases": [
+    {
+      "id": "dis1",
+      "category_en": "Respiratory & Infectious",
+      "category_ar": "الأمراض التنفسية والمعدية",
+      "name_en": "Bacterial Pneumonia",
+      "name_ar": "الالتهاب الرئوي البكتيري",
+      "causative_agent_en": "Streptococcus pneumoniae (most common), Haemophilus influenzae, Staphylococcus aureus, Mycoplasma pneumoniae.",
+      "causative_agent_ar": "المكورات العقدية الرئوية (الأكثر شيوعاً)، المستدمية النزلية، المكورات العنقودية الذهبية، والمفطورة الرئوية.",
+      "diagnostics_en": "Chest X-Ray (lobar consolidation), CBC (leukocytosis), Sputum Culture & Gram Stain, Blood Cultures, Pulse Oximetry & ABG.",
+      "diagnostics_ar": "أشعة الصدر السينية (تصلب فصي)، تعداد الدم الكامل (ارتفاع كريات الدم البيضاء)، مزرعة البلغم وصبغة جرام، مزرعة الدم، وغازات الدم الشرياني (ABG).",
+      "prevention_en": "Pneumococcal vaccine (PCV15/PCV20/PPSV23), Annual Influenza vaccination, Smoking cessation, Strict hand hygiene and droplet precautions.",
+      "prevention_ar": "لقاح المكورات الرئوية، لقاح الإنفلونزا السنوي، الإقلاع عن التدخين، نظافة اليدين الصارمة واحتياطات الرذاذ التنفسي.",
+      "treatment_en": "Empiric broad-spectrum antibiotics (Beta-lactam + Macrolide or Respiratory Fluoroquinolone), Antipyretics, Mucolytics, IV hydration, and Oxygen therapy.",
+      "treatment_ar": "مضادات حيوية واسعة الطيف تجريبية (بيتا لاكتام + ماكروليد أو فلوروكينولون تنفسي)، خافضات الحرارة، مذيبات البلغم، الإماهة الوريدية، والأكسجين.",
+      "nursing_care_en": "1. Position patient in Semi-Fowler's or High-Fowler's to optimize lung expansion.\n2. Monitor SpO2, respiratory rate, and lung sounds every 2-4 hours.\n3. Encourage Incentive Spirometry, deep breathing, and effective coughing.\n4. Maintain hydration (2-3 L/day unless contraindicated) to thin secretions.\n5. Collect sputum specimen BEFORE starting the first antibiotic dose.",
+      "nursing_care_ar": "1. وضع المريض في وضعية شبه الجلوس (Semi-Fowler) لتحسين تمدد الرئتين.\n2. مراقبة تشبع الأكسجين (SpO2) ومعدل التنفس وأصوات الرئة كل 2-4 ساعات.\n3. تشجيع استخدام مقياس التنفس التحفيزي والتنفس العميق والسعال الفعال.\n4. الحفاظ على ترطيب الجسم (2-3 لتر يومياً ما لم يوجد مانع) لتقليل لزوجة الإفرازات.\n5. أخذ عينة البلغم للمزرعة قبل إعطاء أول جرعة مضاد حيوي."
+    },
+    {
+      "id": "dis2",
+      "category_en": "Respiratory & Infectious",
+      "category_ar": "الأمراض التنفسية والمعدية",
+      "name_en": "Pulmonary Tuberculosis (TB)",
+      "name_ar": "السل الرئوي (الدرن)",
+      "causative_agent_en": "Mycobacterium tuberculosis (Acid-Fast Bacillus - AFB, obligate aerobe).",
+      "causative_agent_ar": "المتفطرة السلية (عصية صامدة للحمض AFB، بكتيريا هوائية مجبرة).",
+      "diagnostics_en": "Sputum Acid-Fast Bacilli (AFB) smear & culture, GeneXpert MTB/RIF molecular test, Chest X-Ray (apical cavitary lesions), Tuberculin Skin Test (Mantoux) / IGRA.",
+      "diagnostics_ar": "مسحة ومزرعة البلغم للعصيات الصامدة للحمض (AFB)، فحص GeneXpert الجزيئي، أشعة الصدر (تكهفات في قمة الرئة)، واختبار التوبركولين الجلدي.",
+      "prevention_en": "BCG vaccination in endemic countries, Airborne isolation (negative-pressure room + N95 respirator), Early case detection, Contact tracing and latent TB prophylaxis.",
+      "prevention_ar": "لقاح BCG في المناطق الموبوءة، العزل الهوائي (غرفة ضغط سلبي وكمامة N95)، الاكتشاف المبكر، وفحص المخالطين.",
+      "treatment_en": "RIPE Regimen (6 months): Intensive phase (2 months) with Rifampin, Isoniazid, Pyrazinamide, Ethambutol + Pyridoxine (Vit B6); Continuation phase (4 months) with Rifampin & Isoniazid.",
+      "treatment_ar": "بروتوكول RIPE لمدة 6 أشهر: المرحلة المكثفة (شهرين) ريفامبيسين، أيزونيازيد، بيرازيناميد، إيثامبوتول + فيتامين B6؛ مرحلة الاستمرار (4 أشهر) ريفامبيسين وأيزونيازيد.",
+      "nursing_care_en": "1. Enforce Airborne Isolation Precautions and wear fit-tested N95 mask.\n2. Implement Directly Observed Therapy (DOT) to ensure strict medication adherence.\n3. Monitor liver function tests (hepatotoxicity) and visual acuity/color vision (Ethambutol).\n4. Educate patient that Rifampin turns urine/tears orange-red (harmless).\n5. Instruct patient to cover mouth/nose with tissues and dispose in biohazard bags.",
+      "nursing_care_ar": "1. تطبيق احتياطات العزل الهوائي وارتداء كمامة N95 محكمة الإغلاق.\n2. تطبيق العلاج تحت الإشراف المباشر (DOT) لضمان الالتزام الكامل بالدواء.\n3. مراقبة وظائف الكبد (السمية الكبدية) وحدة البصر وتمييز الألوان (بسبب الإيثامبوتول).\n4. طمأنة المريض بأن دواء ريفامبيسين يلون البول والدموع باللون البرتقالي المحمر.\n5. توجيه المريض لتغطية الفم والأنف بالمناديل والتخلص منها في أكياس النفايات الطبية."
+    },
+    {
+      "id": "dis3",
+      "category_en": "Infectious & Gastrointestinal",
+      "category_ar": "الأمراض المعدية والهضمية",
+      "name_en": "Typhoid Fever (Enteric Fever)",
+      "name_ar": "حمى التيفوئيد (الحمى المعوية)",
+      "causative_agent_en": "Salmonella enterica serovar Typhi (Gram-negative, rod-shaped, flagellated bacterium).",
+      "causative_agent_ar": "بكتيريا السالمونيلا التيفية (بكتيريا عصوية سلبية الجرام متحركة).",
+      "diagnostics_en": "Blood Culture (gold standard in 1st week), Stool & Urine Cultures (2nd-3rd week), Bone Marrow Culture, CBC (leukopenia/relative bradycardia), Widal test (supportive only).",
+      "diagnostics_ar": "مزرعة الدم (المعيار الذهبي في الأسبوع الأول)، مزرعة البراز والبول (الأسبوع الثاني والثالث)، مزرعة نخاع العظم، تعداد الدم الكامل، واختبار فيدال (استرشادي فقط).",
+      "prevention_en": "Safe drinking water and food sanitation, Handwashing with soap, Typhoid vaccination (Vi polysaccharide or Ty21a), Contact isolation for enteric precautions.",
+      "prevention_ar": "توفير مياه شرب آمنة ونظافة الغذاء، غسل اليدين بالصابون، التطعيم بلقاح التيفوئيد، وتطبيق احتياطات العزل المعوي.",
+      "treatment_en": "Targeted antibiotics (Ceftriaxone IV, Azithromycin, or Ciprofloxacin), Fluid and electrolyte replacement, Antipyretics (Paracetamol), Dexamethasone in severe CNS involvement.",
+      "treatment_ar": "مضادات حيوية موجهة (سيفترياكسون وريدي، أزيثروميسين، أو سيبروفلوكساسين)، تعويض السوائل والشوارد، خافضات الحرارة (باراسيتامول)، والديكساميثازون في الحالات العصبية الشديدة.",
+      "nursing_care_en": "1. Implement Enteric Precautions (gloves and gown when handling stool/contaminated items).\n2. Monitor temperature curve and watch for intestinal perforation (sudden severe abdominal pain, rigidity).\n3. Maintain strict Intake & Output (I&O) chart and monitor serum electrolytes.\n4. Provide tepid sponging and prescribed antipyretics for hyperpyrexia.\n5. Educate patient on completing the full antibiotic course to prevent chronic carrier state.",
+      "nursing_care_ar": "1. تطبيق احتياطات العزل المعوي (القفازات والرداء الواقي عند التعامل مع البراز أو الأدوات الملوثة).\n2. مراقبة منحنى الحرارة وملاحظة علامات انثقاب الأمعاء (ألم بطني حاد ومفاجئ وتصلب البطن).\n3. تسجيل السوائل الداخلة والخارجة بدقة ومراقبة شوارد الدم.\n4. عمل كمادات فاترة وإعطاء خافضات الحرارة الموصوفة عند ارتفاع الحرارة الشديد.\n5. تثقيف المريض بإكمال كورس المضاد الحيوي بالكامل لمنع التحول إلى حامل مزمن للبكتيريا."
+    },
+    {
+      "id": "dis4",
+      "category_en": "Infectious & Gastrointestinal",
+      "category_ar": "الأمراض المعدية والهضمية",
+      "name_en": "Cholera",
+      "name_ar": "الكوليرا",
+      "causative_agent_en": "Vibrio cholerae (Gram-negative, comma-shaped, motile bacterium producing cholera toxin; serogroups O1 and O139).",
+      "causative_agent_ar": "ضمة الكوليرا (بكتيريا سلبية الجرام واوية الشكل متحركة تفرز ذيفان الكوليرا؛ النمطان O1 و O139).",
+      "diagnostics_en": "Stool Culture on TCBS agar (gold standard), Dark-field microscopy (shooting-star motility), Rapid Dipstick RDT, Serum Electrolytes & Renal Function (BUN/Creatinine).",
+      "diagnostics_ar": "مزرعة البراز على وسط TCBS (المعيار الذهبي)، الفحص المجهري المظلم، الاختبار السريع (RDT)، وشوارد الدم ووظائف الكلى.",
+      "prevention_en": "Safe water supply, Chlorination/boiling of water, Proper sewage disposal, Oral Cholera Vaccine (OCV), Strict hand hygiene and safe food handling.",
+      "prevention_ar": "توفير مياه شرب نظيفة ومعقمة بالكلور أو الغلي، الصرف الصحي السليم، لقاح الكوليرا الفموي، وغسل اليدين ونظافة الطعام.",
+      "treatment_en": "1. Immediate Aggressive Rehydration: ORS (Plan A/B) or IV Ringer's Lactate (Plan C: 100 mL/kg within 3-6 hrs).\n2. Antibiotics for severe dehydration (Doxycycline single dose, Azithromycin, or Ciprofloxacin).\n3. Oral Zinc supplementation in children.",
+      "treatment_ar": "1. الإماهة الفورية المكثفة: محاليل الإرواء الفموي (ORS) أو محلول رينجر لاكتات الوريدي (100 مل/كجم خلال 3-6 ساعات في الجفاف الشديد).\n2. مضادات حيوية للحالات الشديدة (دوكسيسيكلين جرعة واحدة أو أزيثروميسين).\n3. مكملات الزنك الفموية للأطفال.",
+      "nursing_care_en": "1. Assess dehydration severity rapidly (skin turgor, sunken eyes, radial pulse, capillary refill, mental status).\n2. Use Cholera Cot (bucket beneath bed) to measure rice-water stool output accurately and replace volume-for-volume.\n3. Administer IV Ringer's Lactate rapidly via large-bore cannula until radial pulse normalizes.\n4. Monitor for hypokalemia signs (muscle cramps, arrhythmias) and hypoglycemia.\n5. Disinfect excreta and soiled linens with 0.5% chlorine solution.",
+      "nursing_care_ar": "1. التقييم السريع لدرجة الجفاف (مرونة الجلد، غؤور العينين، النبض الكعبري، امتلاء الشعيرات، والوعي).\n2. استخدام سرير الكوليرا لقياس كمية إسهال «ماء الأرز» بدقة وتعويضها حجماً بحجم.\n3. إعطاء محلول رينجر لاكتات الوريدي بسرعة عبر قنية واسعة حتى عودة النبض الطبيعي.\n4. مراقبة علامات نقص البوتاسيوم (تشنج العضلات واضطراب النظم) ونقص سكر الدم.\n5. تطهير الفضلات والمفروشات الملوثة بمحلول الكلور بتركيز 0.5%."
+    },
+    {
+      "id": "dis5",
+      "category_en": "Cardiovascular Diseases",
+      "category_ar": "أمراض القلب والأوعية الدموية",
+      "name_en": "Infective Endocarditis",
+      "name_ar": "التهاب الشغاف العدوائي",
+      "causative_agent_en": "Staphylococcus aureus (acute), Viridans streptococci (subacute), Enterococci, and HACEK organisms.",
+      "causative_agent_ar": "المكورات العنقودية الذهبية (الحاد)، المكورات العقدية المخضرة (تحت الحاد)، المكورات المعوية، ومجموعة بكتيريا HACEK.",
+      "diagnostics_en": "3 sets of Blood Cultures from separate sites, Transthoracic & Transesophageal Echocardiography (TTE/TEE) showing vegetations, Elevated ESR/CRP, Modified Duke Criteria.",
+      "diagnostics_ar": "3 مجموعات من مزارع الدم من مواقع بزل مختلفة، تخطيط صدى القلب (TTE/TEE) لإظهار التنبتات الصمامية، ارتفاع ESR و CRP، ومعايير ديوك المعدلة.",
+      "prevention_en": "Prophylactic antibiotics (Amoxicillin) before high-risk dental procedures in patients with prosthetic valves/prior endocarditis, Strict aseptic technique for IV catheters.",
+      "prevention_ar": "مضادات حيوية وقائية (أموكسيسيلين) قبل إجراءات الأسنان عالية الخطورة لمرضى الصمامات الصناعية، والتعقيم الصارم للقساطر الوريدية.",
+      "treatment_en": "Prolonged IV bactericidal antibiotics (4-6 weeks: Vancomycin, Gentamicin, Ceftriaxone, or Nafcillin), Antipyretics, Valve surgery if refractory heart failure or large vegetations occur.",
+      "treatment_ar": "مضادات حيوية وريدية قاتلة للبكتيريا لمدة 4-6 أسابيع (فانكومايسين، جنتاميسين، سيفترياكسون)، خافضات الحرارة، وجراحة الصمام عند فشل القلب.",
+      "nursing_care_en": "1. Draw blood cultures strictly BEFORE starting IV antibiotics.\n2. Assess for systemic embolization signs (stroke symptoms, Osler nodes, Janeway lesions, splinter hemorrhages).\n3. Auscultate heart sounds frequently for new or changing murmurs.\n4. Monitor IV site for phlebitis and check drug peak/trough levels to prevent nephrotoxicity.\n5. Balance rest and gradual activity to minimize myocardial oxygen demand.",
+      "nursing_care_ar": "1. سحب عينات مزارع الدم بدقة قبل البدء بإعطاء المضادات الحيوية الوريدية.\n2. تقييم علامات الانصمام الجهازي (أعراض السكتة، عقد أوسلر، آفات جانواي، ونزيف تحت الأظافر).\n3. التسمع المتكرر لأصوات القلب لاكتشاف أي نفخات قلبية جديدة أو متغيرة.\n4. مراقبة موقع القسطرة الوريدية ومستويات الدواء في الدم لمنع السمية الكلوية.\n5. الموازنة بين الراحة والنشاط التدريجي لتقليل استهلاك عضلة القلب للأكسجين."
+    },
+    {
+      "id": "dis6",
+      "category_en": "Neurological & Infectious",
+      "category_ar": "الأمراض العصبية والمعدية",
+      "name_en": "Bacterial Meningitis",
+      "name_ar": "التهاب السحايا البكتيري",
+      "causative_agent_en": "Streptococcus pneumoniae, Neisseria meningitidis (meningococcus), Haemophilus influenzae type b, Listeria monocytogenes.",
+      "causative_agent_ar": "المكورات العقدية الرئوية، النيسرية السحائية، المستدمية النزلية من النوع ب، والليستيريا المستوحدة.",
+      "diagnostics_en": "Lumbar Puncture (CSF analysis: cloudy appearance, high WBC/neutrophils, high protein, low glucose <40 mg/dL), CSF Gram Stain & Culture, Blood Cultures, Head CT before LP if ICP suspected.",
+      "diagnostics_ar": "البزل القطني وتحليل السائل النخاعي (عكر، ارتفاع العدلات والبروتين، انخفاض الجلوكوز <40)، صبغة جرام ومزرعة للسائل النخاعي، مزرعة الدم، وأشعة مقطعية للرأس قبل البزل عند الاشتباه بارتفاع الضغط القحفي.",
+      "prevention_en": "Meningococcal (MenACWY/MenB), Pneumococcal, and Hib vaccines; Chemoprophylaxis (Rifampin or Ciprofloxacin) for close contacts of N. meningitidis; Droplet isolation.",
+      "prevention_ar": "لقاحات المكورات السحائية والرئوية والمستدمية النزلية، الوقاية الدوائية للمخالطين (ريفامبيسين أو سيبروفلوكساسين)، والعزل التنفسي للرذاذ.",
+      "treatment_en": "Emergent IV empiric antibiotics (Ceftriaxone + Vancomycin, plus Ampicillin if >50 yrs or immunocompromised), IV Dexamethasone prior to/with first antibiotic dose, Mannitol for cerebral edema.",
+      "treatment_ar": "مضادات حيوية وريدية عاجلة (سيفترياكسون + فانكومايسين، مع أمبيسيلين لكبار السن أو ناقصي المناعة)، ديكساميثازون وريدي قبل أو مع الجرعة الأولى، ومانيتول للوذمة الدماغية.",
+      "nursing_care_en": "1. Initiate Droplet Precautions immediately until 24 hours after effective antibiotic therapy.\n2. Perform frequent neurological checks (GCS, pupillary reaction, Kernig's & Brudzinski's signs).\n3. Elevate head of bed to 30 degrees and maintain quiet, dimly lit room to reduce photophobia and ICP.\n4. Implement seizure precautions (padded side rails, suction & airway equipment ready).\n5. Monitor strict fluid balance to prevent cerebral edema or SIADH.",
+      "nursing_care_ar": "1. تطبيق احتياطات عزل الرذاذ فوراً وحتى مرور 24 ساعة من بدء المضاد الحيوي الفعال.\n2. إجراء فحص عصبي متكرر (مقياس غلاسكو، استجابة الحدقة، وعلامتي كيرنيغ وبرودزينسكي).\n3. رفع رأس السرير 30 درجة وتوفير بيئة هادئة وإضاءة خافتة لتقليل رهاب الضوء والضغط القحفي.\n4. تطبيق احتياطات التشنجات (تبطين حواجز السرير وتجهيز جهاز الشفط ومجرى الهواء).\n5. مراقبة توازن السوائل بدقة لمنع الوذمة الدماغية."
+    },
+    {
+      "id": "dis7",
+      "category_en": "Endocrine & Metabolic",
+      "category_ar": "أمراض الغدد الصماء والتمثيل الغذائي",
+      "name_en": "Diabetic Ketoacidosis (DKA)",
+      "name_ar": "الحماض الكيتوني السكري",
+      "causative_agent_en": "Non-infectious metabolic emergency; precipitated by infections (UTI, Pneumonia), missed insulin doses, or acute stress.",
+      "causative_agent_ar": "حالة استقلابية طارئة غير معدية؛ تتحفز بالعدوى (التهاب المسالك البولية أو الرئة)، تفويت جرعات الإنسولين، أو الإجهاد الحاد.",
+      "diagnostics_en": "Blood Glucose (>250 mg/dL), Arterial Blood Gas (pH <7.30, HCO3 <18 mEq/L), Positive Serum/Urine Ketones, High Anion Gap, Serum Electrolytes (Potassium, Sodium).",
+      "diagnostics_ar": "سكر الدم (>250 ملجم/ديسيلتر)، غازات الدم الشرياني (pH <7.30، بيكربونات <18)، إيجابية الكيتونات في الدم والبول، ارتفاع الفجوة الأنيونية، وشوارد الدم.",
+      "prevention_en": "Sick-day management education, Regular blood glucose & ketone monitoring, Never omitting basal insulin during illness, Prompt infection treatment.",
+      "prevention_ar": "تثقيف المريض بإدارة أيام المرض، المراقبة المنتظمة لسكر الدم والكيتونات، عدم إيقاف الإنسولين القاعدي أثناء المرض، والعلاج المبكر للعدوى.",
+      "treatment_en": "1. Aggressive IV Fluid resuscitation (0.9% Normal Saline initially).\n2. Continuous IV Regular Insulin infusion (0.1 units/kg/hr).\n3. Potassium replacement once serum K+ <5.2 mEq/L and urine output is established.\n4. Add Dextrose (D5W) to IV fluids when blood glucose reaches 200-250 mg/dL.",
+      "treatment_ar": "1. الإنعاش السريع بالسوائل الوريدية (محلول ملحي 0.9% في البداية).\n2. تسريب وريدي مستمر للإنسولين النظامي (0.1 وحدة/كجم/ساعة).\n3. تعويض البوتاسيوم بمجرد انخفاض
